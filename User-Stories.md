@@ -25,6 +25,7 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 - [ ] As a logged in user, I can delete my image
+- [ ] Once the image has been deleted, I should see that my image has been deleted from my images page
 
 # Likes
 
