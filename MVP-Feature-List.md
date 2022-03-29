@@ -2,20 +2,20 @@
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (i.e. liking and commenting on photos).
+* Users can't use certain features without logging in (i.e. liking and commenting on images).
 * Logged in users are redirected to their logged in homepage.
 * Logged out users are redirected to landing page.
 
 ## 2. Hosting on Heroku
 
-## 3. Photos
-* All users can view all photos
-* Logged in users can view descriptions for each photo
-* Logged in users can view and leave comments for each photo
-* Logged in users can like photos
+## 3. Images
+* All users can view all images
+* Logged in users can view descriptions for each image
+* Logged in users can view and leave comments for each image
+* Logged in users can like images
 
 ## 4. Likes
-* Logged in users can like and unlike photos
+* Logged in users can like and unlike images
 
 ## 5. Comments
 * Logged in users can view all comments
