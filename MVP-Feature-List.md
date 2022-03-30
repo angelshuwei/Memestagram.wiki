@@ -10,11 +10,11 @@
 
 ## 3. Images
 * All users can view all images
-* Logged in users can view descriptions for each image
-* Logged in users can view and leave comments for each image
-* Logged in users can like images
+* Logged in users can post images with captions
+* Logged in users can delete their own images
 
 ## 4. Likes
+* Users can see the amount of likes on images
 * Logged in users can like and unlike images
 
 ## 5. Comments
