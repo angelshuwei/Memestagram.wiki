@@ -36,5 +36,6 @@
 * Code snippets to highlight the best code
 
 ## 8. Bonus Features
+* Search Bar
 * Direct messaging
 * Hashtags
