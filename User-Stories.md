@@ -39,12 +39,12 @@ Acceptance Criteria:
 * As a logged in user, I should be able to unlike an image 
 
 Acceptance Criteria:
-- [ ] As a logged in user, I can unlike an image
+- [ ] As a logged in user, I want to able to unlike an image
 
 # Comments
 
 ### **Create**
-* As a logged in user, I can add a comment for any photo  
+* As a logged in user, I want to add a comment for any photo  
 
 Acceptance Criteria:
 
